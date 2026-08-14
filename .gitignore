@@ -1,0 +1,44 @@
+node_modules/
+
+# Build output
+dist/
+playable-snapshot/
+perf-candidate/
+perf-cand2/
+
+# Capture output — 780 MB of PNGs. Regenerate with tools/baseline.mjs.
+shots/
+
+# Agent scratch
+demo/
+.tmp-demo/
+.tmp-rend/
+revcrops/
+
+# Python Environment
+myenv/
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
